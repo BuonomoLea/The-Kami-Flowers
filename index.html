@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kami Flowers, CSS Illustration & GSAP Animation</title>
+    <meta name="description" content="Kami Flowers: a CSS and GSAP experiment mixing illustrations, text animations and playful design.">
+
+    <!-- Styles fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jomhuria&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rammetto+One&display=swap" rel="stylesheet">    
+    
+    <!-- Styles -->    
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js" defer></script>
+
+    <!-- Custom web components -->
+    <script type="module" src="kami-flower/kami-flower.js" defer></script>
+    <script type="module" src="cloud/cloud.js" defer></script>
+    <script type="module" src="gouttes/gouttes.js" defer></script>
+
+    <!-- Main -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container-principal">
+    <!-- Clouds -->
+    <clouds-element></clouds-element>
+    <clouds-element></clouds-element>
+    <clouds-element></clouds-element>
+    <clouds-element></clouds-element>
+
+    <!-- Cords -->
+    <div class="cordes"></div>
+    <div class="cordes"></div>
+    <div class="cordes"></div>
+    <div class="cordes"></div>
+
+    <div class="cordes-arr corde-left"></div>
+    <div class="cordes-arr corde-right"></div>
+
+    <!-- Watering can -->
+    <section class="arrosoir-container" aria-hidden="true">
+      <div class="eau">
+        <gouttes-element></gouttes-element>
+        <gouttes-element></gouttes-element>
+        <gouttes-element></gouttes-element>
+      </div>
+      <div class="arrosoir-body">
+        <div class="arrosoir-top"></div>
+        <div class="arrosoir-handle"></div>
+        <div class="arrosoir-cou"></div>
+        <div class="arrosoir-head"></div>
+      </div>
+    </section>
+
+    <!-- Text content -->
+    <section class="textuel">
+      <h1 class="title text">Rotating colors</h1>
+      <h2 class="sub-title text">
+        Maybe they are like well-known <br>
+        flowers to all, that's Kami Flowers
+      </h2>
+      <p class="paraph text">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Saepe neque, illo minima animi pariatur laborum, dolore eligendi recusandae sunt dolor quod, quos magnam est ipsum cupiditate sed accusamus dignissimos deserunt.
+        Porro accusantium, minima ipsam voluptate eos necessitatibus! Rerum voluptates unde nisi pariatur nostrum possimus nemo alias facilis aliquid, laudantium culpa consequuntur veritatis provident vitae voluptatibus architecto doloremque harum, adipisci cupiditate!
+        Numquam quisquam eaque porro soluta?
+      </p>
+    </section>
+
+    <!-- Flowers -->
+    <section class="flowers" aria-hidden="true">
+      <kami-flower></kami-flower>
+      <kami-flower></kami-flower>
+      <kami-flower></kami-flower>
+      <kami-flower></kami-flower>
+      <kami-flower></kami-flower>
+    </section>
+
+    <!-- Character (disabled for now) -->
+    <!--
+    <section class="bonhomme">
+      <div class="body-top"></div>
+      <div class="hair"></div>
+      <div class="head">
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+        <div class="mouth"></div>
+      </div>
+      <div class="hair2"></div>
+      <div class="hair3"></div>
+      <div class="hair4"></div>
+      <div class="hand">
+        <div class="finger left"></div>
+        <div class="finger center"></div>
+        <div class="finger right"></div>
+        <div class="finger left"></div>
+        <div class="finger center"></div>
+        <div class="finger right"></div>
+      </div>
+      <div class="chap">
+        <div class="chap-top"></div>
+        <div class="chap-mid"></div>
+        <div class="chap-bottom"></div>
+      </div>
+    </section>
+    -->
+  </div>
+</body>
+</html>

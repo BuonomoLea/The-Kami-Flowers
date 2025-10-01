@@ -1,0 +1,227 @@
+template#kami-flower-template {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* kami flower */
+.container-obj {
+  position: relative;
+  height: 150px;
+  width: 100px;
+  z-index: 666;
+}
+/* pétales */
+.obj {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 50%;
+  width: 10px;
+  height: 80px;
+  border-radius: .5rem;
+}
+.obj:nth-child(1) {
+  background-color: var(--c-blue-dark);
+}
+.obj:nth-child(2) {
+  transform: rotate(15deg);
+  background-color: var(--c-blue);
+}
+.obj:nth-child(3) {
+  transform: rotate(30deg);
+  background-color: var(--c-blue-ligh);
+}
+.obj:nth-child(4) {
+  transform: rotate(45deg);
+  background-color: var(--c-yellow);
+}
+.obj:nth-child(5) {
+  transform: rotate(60deg);
+  background-color:  var(--c-orange);
+}
+.obj:nth-child(6) {
+  transform: rotate(75deg);
+  background-color:  var(--c-orange-dark);
+}
+.obj:nth-child(7) {
+  transform: rotate(90deg);
+  background-color: var(--c-red);
+}
+.obj:nth-child(8) {
+  transform: rotate(105deg);
+  background-color:  var(--c-orange-dark);
+}
+.obj:nth-child(9) {
+  transform: rotate(120deg);
+  background-color:  var(--c-orange);
+}
+.obj:nth-child(10) {
+  transform: rotate(135deg);
+  background-color: var(--c-yellow);
+}
+.obj:nth-child(11) {
+  transform: rotate(150deg);
+  background-color: var(--c-blue-ligh);
+}
+.obj:nth-child(12) {
+  transform: rotate(165deg);
+  background-color: var(--c-blue);
+}
+/* corps */
+.tete {
+  margin: 0 auto;
+  top: 10%;
+  left: 10%;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: wheat;
+}
+/* yeux */
+.tete::before {
+  content: '';
+  position: absolute;
+  top: 14px;
+  left: 30%;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: #000;
+  border-right: 3px solid var(--c-blue);
+  border-left: 3px solid var(--c-orange);
+  transform: translateX(-50%);
+}
+.tete::after {
+  content: '';
+  position: absolute;
+  top: 14px;
+  right: 27%;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: #000;
+  border-right: 3px solid var(--c-blue-dark);
+  border-left: 3px solid var(--c-orange-dark);
+  transform: translateX(50%);
+}
+/* bouche */
+.bouche {
+  top: 16%;
+  left: 48%;
+  width: 15px;
+  height: 20px;
+  border-bottom: 4px solid;
+  border-radius: 50%;
+  background-color: transparent;
+}
+/* tige */
+.tige {
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 100px;
+  border-radius: 5rem;
+  background-color: #000;
+  z-index: -1;
+}
+.leafs {
+  position: absolute;
+  overflow: hidden;
+  background-color: #304a2a;
+}
+.leafs1 {
+  top: 60%;
+  left: 30%;
+  width: 25px;
+  height: 45px;
+  border-radius: 20px 5rem 10px 5rem;
+  transform: rotate(-20deg);
+  z-index: -3;
+  animation: shake 4s cubic-bezier(0.455, 0.030, 0.515, 0.955) infinite forwards;
+}
+.leafs1::before {
+  content: '';
+  position: absolute;
+  bottom: 0%;
+  left: 30%;
+  width: 25px;
+  height: 48px;
+  border-radius: 20px 5rem 50px 5rem;
+  border-left: 2px solid #5eb92d80;
+  transform: rotate(-10deg);
+}
+@keyframes shake {
+  0%,
+  100% {
+    transform: rotate(-20deg);
+    transform-origin: 100% 100%;
+  }
+  10% {
+    transform: rotate(-18deg);
+  }
+  20%,
+  40%,
+  60% {
+    transform: rotate(-14deg);
+  }
+  30%,
+  50%,
+  70% {
+    transform: rotate(-18deg);
+  }
+  80% {
+    transform: rotate(-23deg);
+  }
+  90% {
+    transform: rotate(-20deg);
+  }
+}
+.leafs2 {
+  top: 65%;
+  right: 30%;
+  width: 18px;
+  height: 40px;
+  border-radius: 5rem 20px 5rem 10px;
+  transform: rotate(40deg);
+  z-index: 1;
+  animation: shake2 2.8s cubic-bezier(0.455, 0.030, 0.515, 0.955) infinite forwards;
+}
+.leafs2::before {
+  content: '';
+  position: absolute;
+  bottom: 0%;
+  right: 30%;
+  width: 18px;
+  height: 42px;
+  border-radius: 5rem 20px 5rem 50px;
+  border-right: 2px solid #5eb92d;
+  transform: rotate(10deg);
+}
+@keyframes shake2 {
+  0%,
+  100% {
+    transform: rotate(0deg);
+    transform-origin: 0 100%;
+  }
+  10% {
+    transform: rotate(2deg);
+  }
+  20%,
+  40%,
+  60% {
+    transform: rotate(-4deg);
+  }
+  30%,
+  50%,
+  70% {
+    transform: rotate(4deg);
+  }
+  80% {
+    transform: rotate(-2deg);
+  }
+  90% {
+    transform: rotate(2deg);
+  }
+}
+

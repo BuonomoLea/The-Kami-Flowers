@@ -1,0 +1,51 @@
+#clouds-template {
+  position: absolute;
+  top: 10%;
+  left: 15%;
+  width: 250px;
+  height: 150px;
+  z-index: -1;
+}
+.cloud-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.fond {
+  position: absolute;
+  bottom: 10%;
+  left: 15%;
+  width: 180px;
+  height: 80px;
+  border-radius: 50px;
+  background-color: var(--c-blue-ligh);
+}
+.bulles {
+  position: absolute;
+  border-radius: 50%;
+  background-color: var(--c-blue-ligh);
+}
+.bulles:nth-child(2) {
+  bottom: 10%;
+  left: 10%;
+  width: 90px;
+  height: 90px;
+}
+.bulles:nth-child(3) {
+  bottom: 10%;
+  right: 6%;
+  width: 100px;
+  height: 100px;
+}
+.bulles:nth-child(4) {
+  top: 13%;
+  left: 28%;
+  width: 80px;
+  height: 80px;
+}
+.bulles:nth-child(5) {
+  top: 5%;
+  right: 18%;
+  width: 90px;
+  height: 90px;
+}
