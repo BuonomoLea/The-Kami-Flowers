@@ -288,14 +288,14 @@ clouds-element:nth-child(4) {
 }
 @keyframes cordeRotate {
   0% {
-    transform: rotate(-1deg);
+    transform: rotate(0);
     transform-origin: top center;
   }
   50% {
-    transform: rotate(0);
+    transform: rotate(-1deg);
   }
   100% {
-    transform: rotate(-1deg);
+    transform: rotate(0);
     transform-origin: top center;
   }
 }
@@ -387,10 +387,10 @@ clouds-element:nth-child(4) {
     .arrosoir-cou::after {
       content: '';
       position: absolute;
-      top: 1%;
-      right: 1%;
+      top: 10%;
+      right: 35%;
       width: 3px;
-      height: 100%;
+      height: 70%;
       background: #fdd49e;
       border-radius: 50%;
       z-index: 1;
@@ -399,10 +399,10 @@ clouds-element:nth-child(4) {
     .arrosoir-cou::before {
       content: '';
       position: absolute;
-      top: 1%;
-      right: 1%;
+      top: 18%;
+      right: 25%;
       width: 3px;
-      height: 100%;
+      height: 70%;
       background: #fdd49e;
       border-radius: 50%;
       z-index: 1;
